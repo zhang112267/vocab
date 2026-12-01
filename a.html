@@ -940,7 +940,7 @@
             document.getElementById('input-date').value = todayStr;
             document.getElementById('input-batch-date').value = todayStr;
 
-            const savedSheetsUrl = localStorage.getItem(SHEETS_URL_KEY) || 'https://script.google.com/macros/s/AKfycbzpdvg7jFeh2FBGHt_RzJPrJ1X_eF8YxaCZkuBFDXlCoK7PSZ-TpbHL5FbyeyTjEtj8/exec';
+            const savedSheetsUrl = localStorage.getItem(SHEETS_URL_KEY) || '';
             document.getElementById('sheets-webhook-url').value = savedSheetsUrl;
 
             loadLocalWords();
